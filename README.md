@@ -1,3 +1,7 @@
+> [!NOTE]
+> This repository is archived and no longer maintained.
+> It has been superseded by [Multi-Page Catalog Scraper](https://github.com/Mr-sanabi/multi-page-catalog-scraper), which provides reliable pagination, correct URL resolution, configurable outputs, validation, and structured reporting.
+
 # Public Directory Extractor
 
 A Python CLI tool that extracts listings from a public multi-page catalog and exports structured data to CSV.
